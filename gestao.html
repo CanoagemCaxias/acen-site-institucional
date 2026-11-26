@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área de gestão — ACEN</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="logo-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800;900&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--verde:#014E44;--verde-alt:#023E37;--lima:#D0FF73;--esmeralda:#28EBA7;--menta:#EBFEF8;--carvao:#1A3234;--heading:'Hanken Grotesk',sans-serif;--body:'Poppins',sans-serif;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--body);background:var(--verde);color:var(--menta);min-height:100vh;display:flex;flex-direction:column}
+  header{padding:22px 24px}
+  header a{display:inline-flex;align-items:center;gap:10px;color:var(--menta);text-decoration:none;font-size:13px;opacity:.8}
+  header img{height:34px}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px}
+  .box{width:100%;max-width:760px}
+  .tag{font-family:var(--heading);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lima)}
+  h1{font-family:var(--heading);font-weight:900;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:10px 0 12px;text-transform:uppercase}
+  p.sub{font-weight:300;font-size:15px;opacity:.8;max-width:560px;margin-bottom:34px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{display:block;border-radius:18px;padding:26px;text-decoration:none;transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+  .card h2{font-family:var(--heading);font-weight:800;font-size:22px;margin-bottom:6px}
+  .card p{font-size:13.5px;line-height:1.5;font-weight:400}
+  .card .go{display:inline-block;margin-top:18px;font-family:var(--heading);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  .dir{background:var(--lima);color:var(--verde)}
+  .cons{background:var(--verde-alt);color:var(--menta);border:1px solid rgba(208,255,115,.25)}
+  .cons.off{pointer-events:none;opacity:.55}
+  .cons .go{color:var(--lima)}
+  .badge{position:absolute;top:18px;right:18px;font-family:var(--heading);font-weight:800;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:rgba(208,255,115,.15);color:var(--lima);border-radius:20px;padding:4px 10px}
+  .nota{margin-top:28px;font-size:12.5px;font-weight:300;opacity:.65;line-height:1.6}
+  footer{padding:20px 24px;font-size:12px;opacity:.5;font-weight:300}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="logo-white.png" alt="ACEN"> ← voltar ao site</a></header>
+<main>
+  <div class="box">
+    <span class="tag">Planejamento Estratégico 2027</span>
+    <h1>Área de gestão</h1>
+    <p class="sub">Acesso aos painéis de acompanhamento do planejamento da ACEN. Entre com a sua conta Google autorizada.</p>
+    <div class="cards">
+      <a class="card dir" href="https://script.google.com/macros/s/AKfycbzrhnGCTDQHDjnyuKUE8DjHlG6zDN419A0ffBsJE1gN3adUp8c8NegiK_uBAVFlEVJL/exec" target="_blank" rel="noopener">
+        <h2>Portal da Diretoria</h2>
+        <p>Metas, plano de ação, alunos, vendas, financeiro e governança de todos os departamentos.</p>
+        <span class="go">Acessar →</span>
+      </a>
+      <!-- Para liberar o Conselho: remova a classe "off" e o selo "Em breve" -->
+      <a class="card cons off" href="https://script.google.com/macros/s/AKfycbwCXp6Zi_iJgsyzw9IpXBINXSWzw80yFvruQbdQ4HC1lJgqB9zKcjiCgHPAf2WGvEtj3g/exec" target="_blank" rel="noopener" aria-disabled="true">
+        <span class="badge">Em breve</span>
+        <h2>Portal do Conselho</h2>
+        <p>Acompanhamento informativo do planejamento, sem dados financeiros.</p>
+        <span class="go">Acessar →</span>
+      </a>
+    </div>
+    <p class="nota">Acesso restrito. Só abre para contas Google com permissão da diretoria da ACEN. Na primeira vez, o Google pede para você autorizar o acesso.</p>
+  </div>
+</main>
+<footer>© 2026 Associação Caxiense de Esportes Náuticos · CNPJ 05.488.934/0001-38</footer>
+</body>
+</html>
