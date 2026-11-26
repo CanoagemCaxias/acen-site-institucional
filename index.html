@@ -107,6 +107,13 @@
     transition:background .2s;
   }
   .nav-cta:hover{background:var(--verde-profundo-alt); opacity:1;}
+  .nav-gestao{display:inline-flex; align-items:center; gap:6px; border:1.5px solid var(--verde-profundo); padding:7px 14px; border-radius:3px; font-weight:700;}
+  .nav-gestao svg{width:13px; height:13px; fill:currentColor;}
+  .nav-gestao:hover{background:var(--verde-profundo); color:var(--lima) !important; opacity:1;}
+  .so-mobile{display:none;}
+  .gestao-top{position:absolute; right:32px; top:26px; display:inline-flex; align-items:center; gap:6px; font-family:var(--heading); font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:var(--verde-profundo); border:1.5px solid var(--verde-profundo); padding:7px 14px; border-radius:3px; transition:background .2s, color .2s;}
+  .gestao-top svg{width:13px; height:13px; fill:currentColor;}
+  .gestao-top:hover{background:var(--verde-profundo); color:var(--lima);}
   .nav-toggle{display:none; background:none; border:none; color:var(--verde-profundo); font-size:26px; position:absolute; right:24px; top:22px;}
 
   @media (max-width:900px){
@@ -120,6 +127,9 @@
     nav ul.open{right:0;}
     nav ul li a{color:rgba(235,254,248,0.9);}
     nav ul li .nav-cta{background:var(--lima); color:var(--verde-profundo) !important;}
+    nav ul li .nav-gestao{border-color:rgba(208,255,115,0.6); color:var(--lima);}
+    .so-mobile{display:list-item;}
+    .gestao-top{display:none;}
     .nav-toggle{display:block; position:static;}
   }
 
@@ -619,6 +629,7 @@
 <header>
   <div class="nav-inner">
     <div class="brand"><a href="#"><img src="logo-green.png" alt="ACEN — Associação Caxiense de Esportes Náuticos"></a></div>
+    <a class="gestao-top" href="gestao.html" title="Área de gestão (acesso restrito)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 9V7a5 5 0 0 0-10 0v2H5v13h14V9h-2zm-8-2a3 3 0 0 1 6 0v2H9V7zm4 10.7V19h-2v-1.3a2 2 0 1 1 2 0z"/></svg>Gestão</a>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
     <nav>
       <ul id="navList">
@@ -633,6 +644,7 @@
         <li><a href="#patrocinio">Patrocínio</a></li>
         <li><a href="#contato">Contato</a></li>
         <li><a class="nav-cta" href="https://wa.me/5554996117492?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20teste%20na%20ACEN." target="_blank" rel="noopener">Aula Teste</a></li>
+        <li class="so-mobile"><a class="nav-gestao" href="gestao.html" title="Área de gestão (acesso restrito)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 9V7a5 5 0 0 0-10 0v2H5v13h14V9h-2zm-8-2a3 3 0 0 1 6 0v2H9V7zm4 10.7V19h-2v-1.3a2 2 0 1 1 2 0z"/></svg>Gestão</a></li>
       </ul>
     </nav>
   </div>
